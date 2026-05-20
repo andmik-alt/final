@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OrdEF/WebRestEF.csproj" />
+  <Project Path="WebRestAPI/WebRestAPI.csproj" />
+</Solution>
